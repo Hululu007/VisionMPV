@@ -40,8 +40,8 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | **HDR and Atmos** | HDR10, HDR10+ and HLG are output or converted to match your screen; Dolby Atmos and DTS:X can be bitstreamed over HDMI to your receiver, and the PC can also render them to 5.1 – 9.1.6 speaker layouts. |
 | **Cloud drive hub** | 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more: scan a QR code or sign in, and the films go straight onto the poster wall with no need to download first. |
 | **NAS and media servers** | Add SMB, WebDAV or NFS by entering an IP address; AList / OpenList and STRM play directly; Emby, Jellyfin, Plex, fnOS TV and UGREEN Video connect directly, and several servers can form one library. |
-| **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, and one-click rematching of misidentified films. |
-| **Music library** | Music has its own page with four looks — cover wall, record shelf, track list and record player. Songs from PC folders, cloud drives, NAS, Emby / Jellyfin / Plex and music servers with the Subsonic interface all fit in, and you can keep browsing while they play. (PC) |
+| **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, episodes left on show posters, and one-click rematching of misidentified films. |
+| **Music library** | Music has its own page with five looks: cover wall, record shelf, track list, record player and Cover Flow. Songs from PC folders, cloud drives, NAS, Emby / Jellyfin / Plex and music servers with the Subsonic interface all fit in, and you can keep browsing while they play. (PC) |
 | **Picture Workshop** | Too dark, too bright, colors off? Tune it while the film plays, save it as your own, and it is applied next time. (PC) |
 | **Live TV, remotes and languages** | Import M3U / TXT live sources with program guide and catch-up; scan a QR code and your phone is the remote; the interface comes in Simplified Chinese, Traditional Chinese and English. |
 
@@ -52,7 +52,7 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | Windows 10 / 11 x64 | Stable | [Installer / portable](#download) | The full version: Dolby Vision to the TV, RTX HDR, Atmos rendering, ASIO, Blu-ray disc menus |
 | macOS 14+ (Apple silicon) | Stable | [dmg, notarized by Apple](#download) | The same interface and library as on Windows |
 | macOS 14+ (Intel) | Stable | [dmg, notarized by Apple](#download) | No Atmos rendering or multichannel virtual sound card yet |
-| Android TV / TV boxes | Stable | [APK](#download) | Native 4K interface for the remote, Dolby Vision compositing and passthrough, frame rate matching |
+| Android TV / TV boxes | Stable | [APK](#download) | Native 4K interface for the remote, Dolby Vision compositing and passthrough, frame rate matching; an optional add-on opens Blu-rays with Java menus |
 | Apple TV (tvOS) | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Built-in standalone engine, works without a PC |
 | iPhone / iPad | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Plays films on its own and works as a remote for the TV and PC |
 | Android phones / tablets | Stable | [APK](#download) | Plays films on its own and works as a remote |
@@ -121,9 +121,9 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - Categories, search and favorites, filters by year, tag, region and language, and a random “What to Watch” pick; even a big library loads in batches with cached posters.
 - When adding a folder, choose movies, shows, anime, variety, documentary, concerts, home videos or a custom type, and the poster wall sorts itself into rows. (PC)
 - Hide films you don't want to see and bring them back any time from “Hidden titles”. (PC)
-- Misidentified films or missing posters show up in a “Needs attention” list and the Library Checkup, where you can match them again.
+- Misidentified films or missing posters show up in a “Needs attention” list and the Library Checkup, where you can match them again; folders made by the app are renamed to match, and your original files are not touched.
 - When a film comes in several versions (4K, 1080p, Dolby Vision and so on) you can choose one, and your choice is remembered.
-- Resume and binge-watching (audio and subtitle tracks remembered per season), with intros and credits detected and skipped automatically.
+- Resume and binge-watching (audio and subtitle tracks remembered per season), with intros and credits detected and skipped automatically; with automatic skipping off, the PC version shows a skip button.
 - “Wrap Up”: stops playback and syncs progress, then can put the PC to sleep or shut it down on a timer. (PC)
 - **Watch diary**: every film you finish is noted for you. Add half stars and thoughts, or enter films you saw at the cinema; monthly and yearly reports can be saved as one long picture.
 
@@ -159,6 +159,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 
 - **Speaker presets**: TV speakers, soundbar, home theater, headphones or AV receiver, set up in one click.
 - **HDMI bitstream passthrough**: your receiver decodes Dolby Atmos and DTS:X itself.
+- **DSD passthrough (DoP)**: DSD songs go unchanged to a DAC or receiver that supports DoP; off by default. (PC)
 - **Atmos rendering**: Atmos, DTS:X and IAMF rendered to your speaker layout, with 5.1 to 9.1.6 placement calibration, room correction for each speaker and VST3 plugins. (PC)
 - Upmix stereo to surround, add height channels to 5.1 / 7.1, and virtual surround for headphones; the optional Vision Smart Upmix keeps dialogue mostly in the center and is off by default. (PC)
 - Over an optical cable, multichannel sound can be turned into AC-3 5.1 for your receiver (off by default); 4.0 speakers without a center or subwoofer are supported too. (PC)
@@ -170,11 +171,11 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 <details>
 <summary><b>Playback, subtitles and danmaku</b></summary>
 
-- Blu-ray ISO / BDMV and DVD VIDEO_TS play directly, with disc menus (including BD-J), chapters and multi-version discs. Encrypted discs need your own key database.
+- Blu-ray ISO / BDMV and DVD VIDEO_TS play directly, with disc menus (including BD-J), chapters and multi-version discs; ISOs and Blu-ray folders on a NAS or cloud drive open their menus too (PC). Encrypted discs need your own key database.
 - TV shows with several episodes on one disc are listed by episode; pick one and it plays. (PC)
 - If the connection drops, playback stops where it was; “Retry” goes on from there and the film is not marked as watched. (PC)
 - Side playlist, chapters, bookmarks, A-B loop and picture-in-picture; paste a Bilibili or YouTube link to play it with the player's picture and sound settings. (PC)
-- External subtitles load automatically by your Simplified / Traditional / bilingual / English preference, with two subtitles on screen at once; when there are none, they're matched online.
+- External subtitles load automatically by your Simplified / Traditional / bilingual / English preference, with two subtitles on screen at once and a choice of font weight (PC); when there are none, they're matched online.
 - AI translation of subtitles into bilingual ones (with your own translation service and your own AI quota; a local Ollama works too); subtitles stay comfortable in HDR films.
 - **Subtitle translation without AI**: a local model you download once, or the translation built into macOS, so nothing is sent to an AI service. Text subtitles of foreign live TV can be translated as you watch (on Windows with your own AI service). (PC)
 - **AI effect subtitles** (experimental): text on signs, letters and screens in the picture is recognized and turned into translated effect subtitles that follow the picture, with names translated the way you ask, generated while you watch if you like. (PC)
@@ -186,7 +187,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 <summary><b>Live TV, remotes and multiple devices</b></summary>
 
 - Import M3U / TXT or subscribe to live sources: channel wall, multi-source checks, EPG and catch-up; Emby / Jellyfin live channels can be imported too.
-- **Music library**: open it from the home card or with G and find songs by album, artist, song or playlist; switch between four looks, or fill the whole screen with covers and wander through them. Covers and lyrics in your files come first, and only what is missing is fetched online. (PC)
+- **Music library**: open it from the home card or with G and find songs by album, artist, song or playlist; switch between five looks, or fill the whole screen with covers and wander through them. Covers and lyrics in your files come first, and only what is missing is fetched online. (PC)
 - **Phone remote**: scan the QR code on the PC to pick films, change channels and adjust picture and sound (PC); the phone app also controls the TV apps, and text typed on the phone is sent straight to the TV search.
 - Physical remotes, mouse side buttons and keyboard keys are all customizable.
 - **Voice and assistant API** (experimental): import ready-made Siri shortcuts on iPhone, or let Home Assistant, scripts or your own AI agent find, play and control films on the computer; see the [API guide](docs/语音与助手接口.en.md). (PC)
@@ -215,13 +216,13 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.4.exe` | [v1.39.4](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.4.zip` | [v1.39.4](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.39.3_macOS_arm64.dmg` | [v1.39.3](../../releases/latest) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.39.3_macOS_x86_64.dmg` | [v1.39.3](../../releases/latest) | Notarized by Apple |
-| Android TV | `VisionMPV-AndroidTV-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | Big-screen TV app with a native 4K interface |
-| Android phones / tablets | `VisionMPV-Android-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | arm64-v8a + armeabi-v7a |
+| macOS (Apple silicon) | `VisionMPV_v1.39.4_macOS_arm64.dmg` | [v1.39.4](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.39.4_macOS_x86_64.dmg` | [v1.39.4](../../releases/latest) | Notarized by Apple |
+| Android TV | `VisionMPV-AndroidTV-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | Big-screen TV app with a native 4K interface |
+| Android phones / tablets | `VisionMPV-Android-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
-| Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.39.3-b36-unsigned.ipa` | [v1.39.3](../../releases/tag/v1.39.3) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.3-unsigned.ipa` | [v1.39.3](../../releases/tag/v1.39.3) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.4-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Xbox | Microsoft Store | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | Search for “视界 MPV” (VisionMPV) in the Microsoft Store on your Xbox |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
@@ -262,7 +263,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.4.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.3_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.4_macOS_arm64.dmg
 ```
 
 ## Common keys (PC)

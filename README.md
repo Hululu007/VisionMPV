@@ -38,8 +38,8 @@
 | **HDR 与全景声** | HDR10、HDR10+、HLG 按屏幕能力输出或换算；全景声、DTS:X 可 HDMI 源码直通给功放，电脑还能渲染到 5.1 – 9.1.6 音箱布局。 |
 | **网盘中心** | 115、阿里云盘、夸克、UC、百度、123、天翼、移动云盘、迅雷等，扫码或登录后直接加进海报墙，不用先下载。 |
 | **NAS 与媒体服务器** | SMB、WebDAV、NFS 填 IP 就能加；AList / OpenList、STRM 直接播；Emby、Jellyfin、Plex、飞牛影视、绿联云影视直连，可多台合成一个片库。 |
-| **海报墙与刮削** | 自动下载海报、简介、演员，读取本地 NFO；4K / HDR / 杜比视界角标、多版本选择、认错片一键重新匹配。 |
-| **音乐库** | 听歌有自己的一页：封面墙、唱片架、曲目单、唱机四种样子，电脑文件夹、网盘、NAS、Emby / Jellyfin / Plex 和有 Subsonic 接口的音乐服务器里的歌都能放进来，边放边翻专辑。（电脑） |
+| **海报墙与刮削** | 自动下载海报、简介、演员，读取本地 NFO；4K / HDR / 杜比视界角标、多版本选择、剧集封面写着还剩几集没看；认错片一键重新匹配。 |
+| **音乐库** | 听歌有自己的一页：封面墙、唱片架、曲目单、唱机、Cover Flow 五种样子，电脑文件夹、网盘、NAS、Emby / Jellyfin / Plex 和有 Subsonic 接口的音乐服务器里的歌都能放进来，边放边翻专辑。（电脑） |
 | **画面工坊** | 觉得画面太暗、太亮、颜色不对，边放边调，存成自己的，下次自动套用。（电脑） |
 | **直播、遥控与多语言** | 导入 M3U / TXT 直播源，节目单与回看；手机扫码就是遥控器；界面有简体中文、繁體中文、English。 |
 
@@ -50,7 +50,7 @@
 | Windows 10 / 11 x64 | 正式版 | [安装程序 / 便携版](#下载) | 功能最全：杜比视界电视直出、RTX HDR、全景声渲染、ASIO、蓝光原盘菜单 |
 | macOS 14+（Apple 芯片） | 正式版 | [dmg，已通过苹果公证](#下载) | 和 Windows 同一套界面与片库 |
 | macOS 14+（Intel） | 正式版 | [dmg，已通过苹果公证](#下载) | 暂不含全景声渲染和多声道虚拟声卡 |
-| Android TV / 电视盒子 | 正式版 | [APK](#下载) | 原生 4K 遥控器界面，杜比视界软合成与直通、帧率匹配 |
+| Android TV / 电视盒子 | 正式版 | [APK](#下载) | 原生 4K 遥控器界面，杜比视界软合成与直通、帧率匹配；带 Java 菜单的蓝光可以另装蓝光菜单扩展包 |
 | Apple TV（tvOS） | TestFlight 公测 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 内置本机独立引擎，不开电脑也能用 |
 | iPhone / iPad | TestFlight 公测 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 独立看片，也能当电视和电脑的遥控器 |
 | Android 手机 / 平板 | 正式版 | [APK](#下载) | 独立看片，也能当遥控器 |
@@ -117,9 +117,9 @@
 - 分类、搜索、收藏，按年份、标签、地区、语言筛选，「今晚看什么」随机推荐；片库再大也分批读取、缓存海报。
 - 加文件夹时可以选电影、剧集、动漫、综艺、纪录片、演唱会、家庭视频或自定义，海报墙自动分好栏。（电脑）
 - 不想看到的影片可以隐藏，在「已隐藏的影片」里随时恢复。（电脑）
-- 认错片、没海报时有「需要处理」清单和片库体检，可以重新匹配。
+- 认错片、没海报时有「需要处理」清单和片库体检，可以重新匹配；软件整理出来的文件夹名会一起改，原片不动。
 - 同一部片有 4K、1080p、杜比视界等多个版本时可以自己选，选过的会记住。
-- 续播、追剧连播（每季记住音轨和字幕），自动识别并跳过片头片尾。
+- 续播、追剧连播（每季记住音轨和字幕），自动识别并跳过片头片尾；没开自动跳过时，电脑上会出现「跳过片头」「跳过片尾」按钮。
 - 「一键散场」：停止播放、同步进度，接着让电脑睡眠或定时关机。（电脑）
 - **观影日记**：看完自动记一笔，可以打半星、写感想，也能手动添加在影院看的片子；每月、每年有观影报告，能存成一张长图。
 
@@ -155,6 +155,7 @@
 
 - **音响预设**：电视喇叭、回音壁、家庭影院、耳机、功放，一键设好。
 - **HDMI 源码直通**：功放直接解码杜比全景声、DTS:X。
+- **DSD 原样直通（DoP）**：把 DSD 歌曲原样交给支持 DoP 的解码器或功放，默认关闭。（电脑）
 - **全景声渲染**：把 Atmos、DTS:X、IAMF 渲染到你家的音箱布局，支持 5.1 到 9.1.6 摆位校准、每只音箱的房间校正和 VST3 插件。（电脑）
 - 立体声上混成环绕声、5.1 / 7.1 补出天空声道，耳机虚拟环绕；可选的「视界智能上混」尽量把对白留在中置，默认关闭。（电脑）
 - 用光纤接功放时，可以把多声道声音实时转成 AC-3 5.1，默认关闭；也支持没有中置和低音炮的 4.0 音箱。（电脑）
@@ -166,11 +167,11 @@
 <details>
 <summary><b>播放、字幕与弹幕</b></summary>
 
-- 蓝光 ISO / BDMV、DVD VIDEO_TS 直接播放，支持原盘菜单（含 BD-J）、章节和多版本原盘。加密盘需自备密钥库。
+- 蓝光 ISO / BDMV、DVD VIDEO_TS 直接播放，支持原盘菜单（含 BD-J）、章节和多版本原盘；NAS 和网盘上的 ISO、蓝光文件夹也能进菜单（电脑）。加密盘需自备密钥库。
 - 一张光盘里有好几集的电视剧，按集列出来，点第几集就放第几集。（电脑）
 - 放到一半断线会停在原处，点「重试」从断开的地方接着放，不会误记成看完。（电脑）
 - 侧边播放列表、章节、书签、AB 循环、画中画；粘贴 B 站、YouTube 等链接，用播放器的画质和声音设置来播。（电脑）
-- 外挂字幕自动加载，按简体、繁体、双语、英文偏好选择，双字幕同屏；没字幕时自动在线匹配。
+- 外挂字幕自动加载，按简体、繁体、双语、英文偏好选择，双字幕同屏；字幕字体可以选粗细（电脑）；没字幕时自动在线匹配。
 - AI 把字幕翻译成双语（用你自己的翻译服务，消耗自己的 AI 额度，本机 Ollama 也行）；HDR 片里字幕不刺眼。
 - **翻译字幕可以不用 AI**：用下载好的本地模型，或 Mac 系统自带的翻译，字幕不会发给 AI 服务；看外语直播也能实时翻译文字字幕（Windows 上要用自己的 AI 服务）。（电脑）
 - **AI 特效字幕**（实验）：识别画面上的招牌、信件、屏幕文字，生成跟着画面走的翻译特效字幕，能指定人名地名的译法，可以边看边生成。（电脑）
@@ -182,7 +183,7 @@
 <summary><b>电视直播、遥控与多设备</b></summary>
 
 - 导入 M3U / TXT 或订阅直播源，频道墙、多线路检测、EPG 节目单、回看；也能导入 Emby / Jellyfin 的直播频道。
-- **音乐库**：从首页卡片或按 G 打开，按专辑、歌手、歌曲和播放列表找歌；四种样子随时换，能把整个屏幕变成封面来逛；封面和歌词先用歌曲自带的，缺的联网补。（电脑）
+- **音乐库**：从首页卡片或按 G 打开，按专辑、歌手、歌曲和播放列表找歌；五种样子随时换，能把整个屏幕变成封面来逛；封面和歌词先用歌曲自带的，缺的联网补。（电脑）
 - **手机遥控**：手机扫电脑上的二维码就能选片、换台、调画面和声音（电脑）；手机 App 也能遥控电视版，打字搜索直接推到电视。
 - 实体遥控器、鼠标侧键、键盘按键都能自定义。
 - **语音与助手接口**（实验）：iPhone 一键导入 Siri 快捷指令；也可以用 Home Assistant、脚本或自己的 AI 助手让电脑找片、播放和遥控，见 [接口说明](docs/语音与助手接口.md)。（电脑）
@@ -211,13 +212,13 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.4.exe` | [v1.39.4](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.4.zip` | [v1.39.4](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.39.3_macOS_arm64.dmg` | [v1.39.3](../../releases/latest) | 已通过苹果公证 |
-| macOS（Intel 芯片） | `VisionMPV_v1.39.3_macOS_x86_64.dmg` | [v1.39.3](../../releases/latest) | 已通过苹果公证 |
-| Android TV | `VisionMPV-AndroidTV-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | 电视大屏版，原生 4K 界面 |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | arm64-v8a + armeabi-v7a |
+| macOS（Apple 芯片） | `VisionMPV_v1.39.4_macOS_arm64.dmg` | [v1.39.4](../../releases/latest) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.39.4_macOS_x86_64.dmg` | [v1.39.4](../../releases/latest) | 已通过苹果公证 |
+| Android TV | `VisionMPV-AndroidTV-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | 电视大屏版，原生 4K 界面 |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
-| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.3-b36-unsigned.ipa` | [v1.39.3](../../releases/tag/v1.39.3) | 未签名，需自签 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.3-unsigned.ipa` | [v1.39.3](../../releases/tag/v1.39.3) | 未签名，需自签 / TrollStore / SideStore |
+| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | 未签名，需自签 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.4-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | 未签名，需自签 / TrollStore / SideStore |
 | Xbox | 微软商店 | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微软商店搜索「视界 MPV」安装 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
 
@@ -247,7 +248,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.4.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.3_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.4_macOS_arm64.dmg
 ```
 
 ## 常用按键（电脑版）
