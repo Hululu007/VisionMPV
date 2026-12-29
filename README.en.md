@@ -28,7 +28,7 @@ Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media 
 
 VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and Xbox through the Microsoft Store. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
 
-> Current release: **v1.39.5** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+> Current release: **v1.39.5** (Windows, macOS v1.39.4; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 
@@ -38,10 +38,11 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | --- | --- |
 | **Dolby Vision** | Dual-layer Profile 7 FEL is composited on the device by the VisionMPV CB1 Dolby Cinema engine, keeping L2 / L8 dynamic metadata and cropping black bars from L5; single-layer Profile 5 / 8 is passed through, so the TV gets a native Dolby Vision signal. |
 | **HDR and Atmos** | HDR10, HDR10+ and HLG are output or converted to match your screen; Dolby Atmos and DTS:X can be bitstreamed over HDMI to your receiver, and the PC can also render them to 5.1 – 9.1.6 speaker layouts. |
-| **Cloud drive hub** | 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more: scan a QR code or sign in, and the films go straight onto the poster wall with no need to download first. |
+| **Cloud drive hub** | 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, China Unicom Cloud, Xunlei, Google Drive and more: scan a QR code or sign in, and the films go straight onto the poster wall with no need to download first. |
 | **NAS and media servers** | Add SMB, WebDAV or NFS by entering an IP address; AList / OpenList and STRM play directly; Emby, Jellyfin, Plex, fnOS TV and UGREEN Video connect directly, and several servers can form one library. |
-| **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, episodes left on show posters, and one-click rematching of misidentified films. |
-| **Music library** | Music has its own page with five looks: cover wall, record shelf, track list, record player and Cover Flow. Songs from PC folders, cloud drives, NAS, Emby / Jellyfin / Plex and music servers with the Subsonic interface all fit in, and you can keep browsing while they play. (PC) |
+| **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, episodes left on show posters, and one-click rematching of misidentified films. You can arrange every row of the home page yourself. |
+| **Music library** | Music has its own page with five looks: cover wall, record shelf, track list, record player and Cover Flow. Songs from PC folders, cloud drives, NAS, Emby / Jellyfin / Plex and music servers with the Subsonic interface all fit in, and you can keep browsing while they play. Lyrics light up word by word, and you can build your own player page. (PC) |
+| **Karaoke** | Sing at home to your own songs and music videos. Friends scan a code to pick songs; turn the vocals down, switch the original voice on or off and change the key. Works on computers, Android TV and phones. AI backing tracks are made on your own devices, so songs are not uploaded. |
 | **Picture Workshop** | Too dark, too bright, colors off? Tune it while the film plays, save it as your own, and it is applied next time. (PC) |
 | **Live TV, remotes and languages** | Import M3U / TXT live sources with program guide and catch-up; scan a QR code and your phone is the remote; the interface comes in Simplified Chinese, Traditional Chinese and English. |
 
@@ -120,6 +121,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - **Poster wall**: films and shows from local folders, external drives, NAS and cloud drives come together in one poster wall, with posters, plots and cast downloaded automatically; local NFO files and covers are read too.
 - Categories, search and favorites, filters by year, tag, region and language, and a random “What to Watch” pick; even a big library loads in batches with cached posters.
 - When adding a folder, choose movies, shows, anime, variety, documentary, concerts, home videos or a custom type, and the poster wall sorts itself into rows. (PC)
+- **Arrange the home page yourself**: reorder, show or hide every row, or start from a preset; change nothing and it stays as it was. (PC, Android TV, phone)
 - Hide films you don't want to see and bring them back any time from “Hidden titles”. (PC)
 - Misidentified films or missing posters show up in a “Needs attention” list and the Library Checkup, where you can match them again; folders made by the app are renamed to match, and your original files are not touched.
 - When a film comes in several versions (4K, 1080p, Dolby Vision and so on) you can choose one, and your choice is remembered.
@@ -132,7 +134,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 <details open>
 <summary><b>Cloud drives, NAS and media servers</b></summary>
 
-- **Cloud drive hub**: 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more — scan a QR code or sign in and the films go straight onto the poster wall; new films sync on a schedule, and 115 can be watched in real time.
+- **Cloud drive hub**: 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, China Unicom Cloud, Xunlei, Google Drive and more — scan a QR code or sign in and the films go straight onto the poster wall; new films sync on a schedule, and 115 can be watched in real time.
 - **NAS**: just enter the IP address; SMB, WebDAV and NFS are detected automatically.
 - **AList / OpenList**: mounted folders and STRM files play the cloud drive address directly.
 - **Media servers**: Emby, Jellyfin, Plex, fnOS TV and UGREEN Video connect directly; several servers can be combined into one library, with progress, watched state and favorites synced back.
@@ -188,6 +190,10 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 
 - Import M3U / TXT or subscribe to live sources: channel wall, multi-source checks, EPG and catch-up; Emby / Jellyfin live channels can be imported too.
 - **Music library**: open it from the home card or with G and find songs by album, artist, song or playlist; switch between five looks, or fill the whole screen with covers and wander through them. Covers and lyrics in your files come first, and only what is missing is fetched online. (PC)
+- **Lyrics word by word**: words light up as they are sung, or a whole line at a time. (PC, Android TV, phone)
+- **Build your own player page**: vinyl, needle meters, spectrum, waveform and lyrics; show what you like and save your own sets. (PC)
+- **Karaoke**: sing to the songs, concerts and music videos in your library; on the PC also to songs from YouTube and Bilibili. Friends scan a code to pick songs. (PC, Android TV, phone)
+- **Phone as microphone, with scoring**: sing into the VisionMPV phone app and hear yourself from the speakers. Songs with an AI backing track can be scored. Nothing is recorded, saved or uploaded. (Windows, Android TV)
 - **Phone remote**: scan the QR code on the PC to pick films, change channels and adjust picture and sound (PC); the phone app also controls the TV apps, and text typed on the phone is sent straight to the TV search.
 - Physical remotes, mouse side buttons and keyboard keys are all customizable.
 - **Voice and assistant API** (experimental): import ready-made Siri shortcuts on iPhone, or let Home Assistant, scripts or your own AI agent find, play and control films on the computer; see the [API guide](docs/语音与助手接口.en.md). (PC)
@@ -216,13 +222,13 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.5.exe` | [v1.39.5](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.5.zip` | [v1.39.5](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.39.4_macOS_arm64.dmg` | [v1.39.4](../../releases/latest) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.39.4_macOS_x86_64.dmg` | [v1.39.4](../../releases/latest) | Notarized by Apple |
-| Android TV | `VisionMPV-AndroidTV-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | Big-screen TV app with a native 4K interface |
-| Android phones / tablets | `VisionMPV-Android-v1.39.4.apk` | [v1.39.4](../../releases/tag/v1.39.4) | arm64-v8a + armeabi-v7a |
+| macOS (Apple silicon) | `VisionMPV_v1.39.4_macOS_arm64.dmg` | [v1.39.4](../../releases/tag/v1.39.4) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.39.4_macOS_x86_64.dmg` | [v1.39.4](../../releases/tag/v1.39.4) | Notarized by Apple |
+| Android TV | `VisionMPV-AndroidTV-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | Big-screen TV app with a native 4K interface |
+| Android phones / tablets | `VisionMPV-Android-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.4-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.5-unsigned.ipa` | [v1.39.5](../../releases/tag/v1.39.5) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Xbox | Microsoft Store | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | Search for “视界 MPV” (VisionMPV) in the Microsoft Store on your Xbox |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
