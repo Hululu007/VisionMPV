@@ -278,7 +278,7 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.39.5_macOS_arm64.dmg
 
 **Telegram**：[頻道](https://t.me/VisionMPV) 看更新，[群組](https://t.me/VisionMPV1) 裡交流和回饋。
 
-也可以用微信掃描 QR Code 加入內測微信群（QR Code 12 月 31 日前有效，過期請先加 QQ 群）：
+也可以用微信掃描 QR Code 加入內測微信群（QR Code 1 月 5 日前有效，過期請先加 QQ 群）：
 
 <img src="screenshots/wechat-group.png" width="220" alt="視界 MPV 內測微信群 QR Code">
 

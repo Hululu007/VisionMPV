@@ -293,7 +293,7 @@ Want to try new features first and talk to the developer directly? Join the beta
 
 **Telegram**: the [channel](https://t.me/VisionMPV) posts updates; the [group](https://t.me/VisionMPV1) is for chat and feedback.
 
-You can also scan this code with WeChat to join the beta WeChat group (it works until 31 December; after that, join the QQ group first):
+You can also scan this code with WeChat to join the beta WeChat group (it works until 5 January; after that, join the QQ group first):
 
 <img src="screenshots/wechat-group.png" width="220" alt="QR code of the VisionMPV beta WeChat group">
 
