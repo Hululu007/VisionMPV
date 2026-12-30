@@ -51,7 +51,7 @@
 | Windows 10 / 11 x64 | 正式版 | [安裝程式 / 可攜版](#下載) | 功能最全：杜比視界電視直出、RTX HDR、全景聲渲染、ASIO、藍光原盤選單 |
 | macOS 14+（Apple 晶片） | 正式版 | [dmg，已通過 Apple 公證](#下載) | 和 Windows 同一套介面與片庫 |
 | macOS 14+（Intel） | 正式版 | [dmg，已通過 Apple 公證](#下載) | 暫不含全景聲渲染和多聲道虛擬音效卡 |
-| Android TV / 電視盒子 | 正式版 | [APK](#下載) | 原生 4K 遙控器介面，杜比視界軟合成與直通、影格率匹配；帶 Java 選單的藍光可以另裝藍光選單擴充套件 |
+| Android TV / 電視盒子 | 正式版 | [APK](#下載) | 原生 4K 遙控器介面，杜比視界軟合成與直通、影格率匹配；內建藍光選單，帶 Java 選單的藍光不用另裝擴充套件 |
 | Apple TV（tvOS） | TestFlight 公測 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 內建本機獨立引擎，不開電腦也能用 |
 | iPhone / iPad | TestFlight 公測 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 獨立看片，也能當電視和電腦的遙控器 |
 | Android 手機 / 平板 | 正式版 | [APK](#下載) | 獨立看片，也能當遙控器 |
@@ -100,6 +100,7 @@
 </table>
 
 - **雙層杜比視界（Profile 7 FEL / MEL）本機軟合成**：視界 CB1 杜比影院引擎重建增強層，保留 L2 / L8 動態中繼資料，按 L5 資訊去黑邊。Windows、macOS、Android TV、Apple TV 都能用。
+- **安卓電視上合成兩層，照常亮杜比標**（實驗）：由電視自己的杜比解碼器把基礎層和增強層合起來，預設開啟；合不了會自動改回單層杜比，並寫明原因。能不能用要看電視和片源。
 - **單層杜比視界（Profile 5 / 8）直通**：電視版把原生杜比視界訊號交給電視；Windows 上用 NVIDIA 顯示卡（部分 AMD 顯示卡為實驗功能）連杜比視界電視也能直出，電視進入杜比模式。
 - Apple 晶片的 Mac 接杜比視界電視時，也能讓電視進入杜比視界（實驗功能，要看電視和連線方式）。
 - 其他情況按螢幕能力換算成 HDR10 或普通畫面，不黑畫面；HDR10、HDR10+、HLG 都能播，普通片可用 RTX HDR（Windows · RTX 顯示卡）或 CB1 轉成 HDR。
@@ -218,13 +219,13 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.6.exe` | [v1.39.6](../../releases/latest) | 安裝程式 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.6.zip` | [v1.39.6](../../releases/latest) | 可攜壓縮檔，解壓即用 |
-| macOS（Apple 晶片） | `VisionMPV_v1.39.5_macOS_arm64.dmg` | [v1.39.5](../../releases/latest) | 已通過 Apple 公證 |
-| macOS（Intel 晶片） | `VisionMPV_v1.39.5_macOS_x86_64.dmg` | [v1.39.5](../../releases/latest) | 已通過 Apple 公證 |
-| Android TV | `VisionMPV-AndroidTV-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | 電視大螢幕版，原生 4K 介面 |
-| Android 手機 / 平板 | `VisionMPV-Android-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | arm64-v8a + armeabi-v7a |
+| macOS（Apple 晶片） | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Intel 晶片） | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/latest) | 已通過 Apple 公證 |
+| Android TV | `VisionMPV-AndroidTV-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | 電視大螢幕版，原生 4K 介面 |
+| Android 手機 / 平板 | `VisionMPV-Android-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入測試](https://testflight.apple.com/join/upbqMNuP) | 推薦，自動更新；安裝方法見下 |
 | Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | 未簽名，需自簽 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.5-unsigned.ipa` | [v1.39.5](../../releases/tag/v1.39.5) | 未簽名，需自簽 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.6-unsigned.ipa` | [v1.39.6](../../releases/tag/v1.39.6) | 未簽名，需自簽 / TrollStore / SideStore |
 | Xbox | 微軟商店 | [視界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微軟商店搜尋「視界 MPV」安裝 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 測試版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真實桌面驗證 |
 
@@ -254,7 +255,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.6.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.5_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.6_macOS_arm64.dmg
 ```
 
 ## 常用按鍵（電腦版）

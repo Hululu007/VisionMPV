@@ -53,7 +53,7 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | Windows 10 / 11 x64 | Stable | [Installer / portable](#download) | The full version: Dolby Vision to the TV, RTX HDR, Atmos rendering, ASIO, Blu-ray disc menus |
 | macOS 14+ (Apple silicon) | Stable | [dmg, notarized by Apple](#download) | The same interface and library as on Windows |
 | macOS 14+ (Intel) | Stable | [dmg, notarized by Apple](#download) | No Atmos rendering or multichannel virtual sound card yet |
-| Android TV / TV boxes | Stable | [APK](#download) | Native 4K interface for the remote, Dolby Vision compositing and passthrough, frame rate matching; an optional add-on opens Blu-rays with Java menus |
+| Android TV / TV boxes | Stable | [APK](#download) | Native 4K interface for the remote, Dolby Vision compositing and passthrough, frame rate matching; Blu-ray menus built in, including Java menus, with no add-on to install |
 | Apple TV (tvOS) | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Built-in standalone engine, works without a PC |
 | iPhone / iPad | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Plays films on its own and works as a remote for the TV and PC |
 | Android phones / tablets | Stable | [APK](#download) | Plays films on its own and works as a remote |
@@ -104,6 +104,7 @@ Screenshots show the Chinese interface; English and Traditional Chinese are a se
 </table>
 
 - **Dual-layer Dolby Vision (Profile 7 FEL / MEL) composited on the device**: the VisionMPV CB1 Dolby Cinema engine rebuilds the enhancement layer, keeps L2 / L8 dynamic metadata and crops black bars from L5. Works on Windows, macOS, Android TV and Apple TV.
+- **Both layers on Android TV, with the Dolby Vision logo** (experimental): the TV's own Dolby decoder puts the base layer and the enhancement layer together. On by default; if it can't be done, the film plays in single-layer Dolby Vision and you are told why. It depends on the TV and the film.
 - **Single-layer Dolby Vision (Profile 5 / 8) passthrough**: the TV apps hand the native Dolby Vision signal to the TV; on Windows, an NVIDIA graphics card (some AMD cards are experimental) connected to a Dolby Vision TV also outputs it directly and the TV switches to Dolby mode.
 - An Apple silicon Mac connected to a Dolby Vision TV can also make the TV enter Dolby Vision (experimental; it depends on the TV and the connection).
 - Otherwise it's converted to HDR10 or a standard picture to suit the screen, with no black screen; HDR10, HDR10+ and HLG all play, and standard films can be turned into HDR with RTX HDR (Windows · RTX cards) or CB1.
@@ -222,13 +223,13 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.6.exe` | [v1.39.6](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.6.zip` | [v1.39.6](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.39.5_macOS_arm64.dmg` | [v1.39.5](../../releases/latest) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.39.5_macOS_x86_64.dmg` | [v1.39.5](../../releases/latest) | Notarized by Apple |
-| Android TV | `VisionMPV-AndroidTV-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | Big-screen TV app with a native 4K interface |
-| Android phones / tablets | `VisionMPV-Android-v1.39.5.apk` | [v1.39.5](../../releases/tag/v1.39.5) | arm64-v8a + armeabi-v7a |
+| macOS (Apple silicon) | `VisionMPV_v1.39.6_macOS_arm64.dmg` | [v1.39.6](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.39.6_macOS_x86_64.dmg` | [v1.39.6](../../releases/latest) | Notarized by Apple |
+| Android TV | `VisionMPV-AndroidTV-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | Big-screen TV app with a native 4K interface |
+| Android phones / tablets | `VisionMPV-Android-v1.39.6.apk` | [v1.39.6](../../releases/tag/v1.39.6) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.39.4-b37-unsigned.ipa` | [v1.39.4](../../releases/tag/v1.39.4) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.5-unsigned.ipa` | [v1.39.5](../../releases/tag/v1.39.5) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.6-unsigned.ipa` | [v1.39.6](../../releases/tag/v1.39.6) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Xbox | Microsoft Store | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | Search for “视界 MPV” (VisionMPV) in the Microsoft Store on your Xbox |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
@@ -269,7 +270,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.6.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.5_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.6_macOS_arm64.dmg
 ```
 
 ## Common keys (PC)
